@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./styles/reset.css">
+    <link rel="stylesheet" href="./styles/main.css">
+    <link rel="stylesheet" href="./styles/film.css">
+    <title>MovieSearchApp</title>
+</head>
+<body>
+
+    <div class="wrapper">
+        <input id="inputNameFilm" class="input_name_film" placeholder="Название фильма" type="text">
+        <button id="buttonSearch" class="button_search">Найти</button>
+    </div>
+
+    <div id="filmContainer" class="film">
+        <div class="film_wrapper">
+            <img id="filmnPoster" class="film_poster" src="" alt="Постер фильма">
+            <div id="infoFilm" class="info_film">
+                <h2 id="filmName" class="filmn_name"></h2>
+                <h3 id="filmYear" class="film_year"></h3>
+                <p id="contentType" class="content_type"></p>
+            </div>
+        </div>
+    </div>
+
+    <section id="fullFilm" class="full_film">
+        <p id="backToSearch" class="back_to_search">Назад к поиску</p>
+        <div id="aboutFilmWrapper" class="about_film_wrapper">
+            <img id="filmnPosterAbout" class="film_poster_about" src="" alt="Постер">
+            <div>
+                <h2 id="nameFilmAbout" class="name_film_about"></h2>
+                <p id="aboutFilm" class="about_film"></p>
+            </div>
+        </div>
+        <p id="annotationFilm" class="annotation_film"></p>
+    </section>
+    <script src="index.js"></script>
+</body>
+</html>

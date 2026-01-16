@@ -1,0 +1,40 @@
+.full_film {
+    display: none;
+}
+.back_to_search {
+    margin-top: 60px;
+    margin-left: 172px;
+    font-weight: 700;
+    font-size: 40px;
+    color: #000;
+    cursor: pointer;
+}
+.about_film_wrapper {
+    margin-top: 125px;
+    margin-left: 178px;
+    display: flex;
+    gap: 90px;
+}
+.film_poster_about {
+    width: 300px;
+    height: 372px;
+}
+.name_film_about {
+    font-weight: 700;
+    font-size: 50px;
+    color: #000;
+}
+.about_film {
+    margin-top: 23px;
+    font-weight: 400;
+    font-size: 30px;
+    color: #000;
+}
+.annotation_film{
+    margin: 0 auto;
+    margin-top: 75px;
+    font-weight: 400;
+    font-size: 30px;
+    max-width: 959px;
+    color: #000;
+}

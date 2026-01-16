@@ -1,0 +1,59 @@
+.wrapper {
+    margin-top: 102px;
+    margin-left: 193px;
+    display: flex;
+    gap: 24px;
+}
+.input_name_film {
+    border: 1px solid #000;
+    width: 500px;
+    height: 60px;
+    background: rgba(255, 255, 255, 0.2);
+    box-sizing: border-box;
+
+    font-weight: 400;
+    font-size: 32px;
+    color: #979797;
+    padding-left: 15px;
+    line-height: 39px;
+}
+.button_search {
+    border: none;
+    width: 250px;
+    height: 60px;
+    box-sizing: border-box;
+    background-color: #0094FF;
+    cursor: pointer;
+
+    font-weight: 400;
+    font-size: 32px;
+    text-align: center;
+    color: #fff;
+}
+
+.film {
+    margin-top: 48px;
+    margin-left: 160px;
+    border-radius: 35px;
+    width: 660px;
+    height: 216px;
+
+
+    /* display: none; */
+}
+.film:hover {
+    background: #d9d9d9;
+    transition-duration: 0.5s ;
+}
+.film_wrapper {
+    display: flex;
+    gap: 65px;
+    padding-top: 41px;
+    padding-left: 33px;
+    padding-bottom: 27px;
+
+}
+.film_poster {
+    width: 100px;
+    height: 148px;
+}
